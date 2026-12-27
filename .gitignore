@@ -1,0 +1,16 @@
+# Build and local configuration
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+*.apk
+*.aab
+diagnostics/
+reports/

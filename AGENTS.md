@@ -1,0 +1,4 @@
+# DriveSecurity — regole operative
+Applica il protocollo permanente FordFiesta e DriveHub (AGENTS.md, AUTORADIO_SPECIFICATIONS.md, scheda app). Leggi i checkpoint prima di agire; aggiorna e verifica DriveHub e TXT Google Drive dopo ogni attività significativa.
+Repository pubblica: nessun dato sensibile, dump, segreto, materiale di firma. Modalità iniziale solo lettura: niente Device Owner, policy, VPN, root o modifica impostazioni/OEM. Non introdurre installazioni silenziose. Nessuna protezione reale prima dei gate documentati, del recupero verificato e del collaudo degli altri APK. Preserva le funzioni automotive.
+Design GT adattivo alle finestre e insets reali, approvazione grafica esclusivamente utente; niente stati fittizi. Prima di implementare la grafica congelare la proposta approvata. CI/test/firma/installabilità/regressioni obbligatori; APK solo Releases, mai Artifacts. Link a run reali; non inventare esiti.
